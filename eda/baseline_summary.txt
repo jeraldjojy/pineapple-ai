@@ -1,0 +1,12 @@
+
+===== Green Price: walk-forward MAE (Rs/kg, lower = better) =====
+  average price level in data      : Rs 36.2/kg
+  naive: train mean                : Rs 9.09
+  naive: same day last year        : Rs 9.86   (folds with >=1 year of history: 4)
+  Gradient Boosting, date-only     : Rs 9.09
+
+===== Ripe Price: walk-forward MAE (Rs/kg, lower = better) =====
+  average price level in data      : Rs 40.4/kg
+  naive: train mean                : Rs 10.88
+  naive: same day last year        : Rs 11.57   (folds with >=1 year of history: 4)
+  Gradient Boosting, date-only     : Rs 11.29

@@ -1,0 +1,56 @@
+=== DATA CHECK ===
+Rows: 1827   Range: 2021-07-02 to 2026-07-02
+Missing days: 0   Duplicate dates: 0   Nulls: 0
+
+       Special Grade Green Price  Green Price  Ripe Price
+count                     1827.0       1827.0      1827.0
+mean                        38.0         36.2        40.4
+std                         10.4         10.3        12.1
+min                         18.0         16.0        14.0
+25%                         30.0         28.0        30.0
+50%                         37.0         35.0        39.0
+75%                         46.0         44.0        51.0
+max                         74.0         72.0        67.0
+
+=== MONTHLY AVERAGE PRICE (Rs/kg) ===
+       Green Price  Ripe Price
+Month                         
+1             30.3        35.9
+2             37.7        41.1
+3             41.9        47.8
+4             40.3        45.6
+5             37.1        34.2
+6             47.9        47.0
+7             35.0        41.8
+8             33.8        38.2
+9             40.3        47.2
+10            34.3        40.3
+11            29.9        33.0
+12            26.6        32.3
+
+=== DECOMPOSITION (Green) - share of weekly variance ===
+  seasonal component variance / total: 35%
+  trend component variance / total   : 12%
+  residual variance / total          : 37%
+
+=== DECOMPOSITION (Ripe) - share of weekly variance ===
+  seasonal component variance / total: 33%
+  trend component variance / total   : 8%
+  residual variance / total          : 46%
+
+=== ROLLING STATS (Green) ===
+  rolling mean range: 21.5 to 51.5   rolling std range: 1.1 to 14.6
+=== ROLLING STATS (Ripe) ===
+  rolling mean range: 24.5 to 55.0   rolling std range: 2.7 to 15.9
+  -> mean and spread both drift over time: the raw series is NOT stationary.
+
+=== AUTOCORRELATION at the harvest horizon ===
+  Green   lag 30: +0.26   lag 90: +0.29   lag 100: +0.26   lag 120: +0.07   lag 365: +0.23
+  Ripe    lag 30: +0.10   lag 90: +0.25   lag 100: +0.21   lag 120: +0.01   lag 365: +0.21
+
+=== CORRELATION BETWEEN PRICE GRADES ===
+                           Special Grade Green Price  Green Price  Ripe Price
+Special Grade Green Price                      1.000        0.998       0.860
+Green Price                                    0.998        1.000       0.861
+Ripe Price                                     0.860        0.861       1.000
+
